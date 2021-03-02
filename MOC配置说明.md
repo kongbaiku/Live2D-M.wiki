@@ -146,7 +146,7 @@ PS："hit_areas"的"face"对应的是MOD的表情文件"expressions"，属于特
 
 除了"idle","sleepy"其他四项均为点击区域触发，与上面"hit_areas"和"hit_areas_custom"的设定相对应。
 
-实例如下：
+动作配置实例如下：
 
 ```javascript
 "tap_body":[
@@ -163,8 +163,8 @@ PS："hit_areas"的"face"对应的是MOD的表情文件"expressions"，属于特
 >  "file"：动作文件路径。  
 >  "sound"：音频文件路径。  
 >  "text"：音频对应文本。  
->  "fade_in"：渐入，无特殊要求默认0即可。  
->  "fade_out"：渐出，无特殊要求默认0即可。  
+>  "fade_in"：淡入，无特殊要求默认0即可。  
+>  "fade_out"：淡出，无特殊要求默认0即可。  
 
 ***
 
