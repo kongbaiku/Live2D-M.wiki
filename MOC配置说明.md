@@ -75,13 +75,14 @@
 
 ***
 
-### "version"，"model"，"textures"
+### "version"，"model"，"textures"，"physics"
 
-其中"version"，"model"，"textures"为基础配置，分别对应"版本"，"模型"，"贴图"，按照实际填写即可。  
+其中"version"，"model"，"textures"，"physics"为基础配置，分别对应"版本"，"模型"，"贴图"，"物理"，按照实际填写即可。  
 
 >  "version"：不做要求，可随意填写或者不做修改。  
 >  "model"：为对应目录下的.moc文件。  
 >  "textures"：为对应目录下的.png文件。  
+>  "physics"：为对应目录下的physics.json文件。  
 
 ***
 
@@ -138,12 +139,14 @@ PS："hit_areas"的"face"对应的是MOD的表情文件"expressions"，属于特
 
 >  "idle"：待机动作。  
 >  "sleepy"：休眠动作（待机动作下无操作约40s触发）。  
->  "tap_special"：特殊区域动作。 
+>  "tap_special"：特殊区域动作。  
 >  "flick_head"：摸头。  
->  "tap_body"：摸身体。 
+>  "tap_body"：摸身体。  
 >  "tap_leg"：摸腿。  
 
 除了"idle","sleepy"其他四项均为点击区域触发，与上面"hit_areas"和"hit_areas_custom"的设定相对应。
+
+实例如下：
 
 ```javascript
 "tap_body":[
@@ -159,6 +162,31 @@ PS："hit_areas"的"face"对应的是MOD的表情文件"expressions"，属于特
 
 >  "file"：动作文件路径。  
 >  "sound"：音频文件路径。  
->  "text"：音频对应文本。 
+>  "text"：音频对应文本。  
 >  "fade_in"：渐入，无特殊要求默认0即可。  
->  "fade_out"：渐出，无特殊要求默认0即可。 
+>  "fade_out"：渐出，无特殊要求默认0即可。  
+
+***
+
+### "expressions"
+
+"expressions"为MOD表情配置，我接触的也不多，shizuku的MOD里有具体实例，可供参考。
+
+"expressions"项目的表情采取的是随机选取，所以只需要按照顺序并注意文件路径即可。
+
+```javascript
+"expressions": [{
+            "name": "f01",
+            "file": "exp/f01.exp.json"
+        }, {
+            "name": "f02",
+            "file": "exp/f02.exp.json"
+        }, {
+            "name": "f03",
+            "file": "exp/f03.exp.json"
+        }, {
+            "name": "f04",
+            "file": "exp/f04.exp.json"
+        }
+]
+```
