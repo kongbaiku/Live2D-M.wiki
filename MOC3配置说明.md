@@ -152,7 +152,7 @@ MOC3和MOC的配置有所不同，之前的大部分配置被归到"FileReferenc
 >  "Textures"：为对应目录下的.png文件。  
 >  "Physics"：为对应目录下的physics3.json文件。  
 
-"Layout"为布局设置，为了方便在MOC的基础上只保留了"width"，"height"，"center_x"，"center_y"四项，不同的是"center"的倍数调大了，所以值同样也会比较大。
+"Layout"为布局设置，为了方便，在MOC的基础上只保留了"width"，"height"，"center_x"，"center_y"四项，不同的是"center"的倍数调大了，所以值同样也会比较大。
 
 >  "width"：对应MOD宽度，无明显表现，与"height"项相同即可。  
 >  "height"：对应MOD高度，具体表现为MOD的体积大小改变，如果MOD初始显示体积过小，可通过此项适度放大。（建议区间1-10）  
@@ -212,9 +212,10 @@ PS：当区域重叠的时候"HitAreas_Custom"的优先级要高于"HitAreas"，
       "Motion": "TapBody"
     },
     {
-      "Name": "Head",
-      "Id": "TouchHead",
-      "Motion": "TapHead:touch_head"
+      "Name": "Special",
+      "Id": "TouchSpecial",
+      "Order": 1,
+      "Motion": "TapSpecial:touch_special"
     }
 ]
 ```
@@ -224,6 +225,8 @@ PS：当区域重叠的时候"HitAreas_Custom"的优先级要高于"HitAreas"，
 （"Id"项主要看的是你到手的MOD在制作时是否有设置，属于不可改变的先天条件，至少我不会改_(:3」∠)_）
 
 "Motion"是点击区域对应的动作项，可以设置为触发整个动作项后随机选取动作，或者指定动作项里单一某个动作，增加了可操作性。
+
+"Order"是点击区域的优先度，按Order排序，Order值越大，区域优先度越高，没有Order的设置为默认值0。
 
 ***
 
