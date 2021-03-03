@@ -116,6 +116,8 @@
 
 PS："hit_areas"的"face"对应的是MOD的表情文件"expressions"，属于特殊区域，只能在"hit_areas"里激活，无法设置为"hit_areas_custom"，不过带有exp文件的MOD一般也自带身体划区，问题不大。
 
+PS2：当区域重叠的时候"hit_areas"的优先级要高于"hit_areas_custom"，子项的优先级为"special">"face">"head">"body">"leg",
+
 ***
 
 ### "hit_areas_custom"
