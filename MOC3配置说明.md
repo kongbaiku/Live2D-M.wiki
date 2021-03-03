@@ -14,7 +14,7 @@
       "textures/texture_00.png"
     ],
     "Physics": "lafei_4.physics3.json",
-	"Layout": { "center_x": 0, "center_y": 0, "width": 1.5, "height": 1.5 },
+    "Layout": { "center_x": 0, "center_y": 0, "width": 1.5, "height": 1.5 },
     "Motions": {
       "Idle": [
         {
